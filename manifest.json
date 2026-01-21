@@ -1,0 +1,15 @@
+{
+  "name": "Wei8aMinute Project Manager",
+  "short_name": "Wei8aMinute",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f8fafc",
+  "theme_color": "#2563eb",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "type": "image/svg+xml",
+      "sizes": "512x512"
+    }
+  ]
+}
